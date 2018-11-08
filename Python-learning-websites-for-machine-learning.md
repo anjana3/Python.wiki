@@ -9,3 +9,7 @@
 **(book for embeding ml application into web)**
 
 > https://www.packtpub.com/mapt/book/big_data_and_business_intelligence/9781783555130/9
+
+**(best best for python leaning with machine leaning if you want to start***** ml in real time )**
+
+> https://machinelearningmastery.com/machine-learning-in-python-step-by-step/
