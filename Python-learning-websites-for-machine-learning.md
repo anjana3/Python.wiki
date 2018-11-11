@@ -13,3 +13,7 @@
 **(best best for python leaning with machine leaning if you want to start***** ml in real time )**
 
 > https://machinelearningmastery.com/machine-learning-in-python-step-by-step/
+
+**(linear regression code in python)**
+
+> https://towardsdatascience.com/linear-regression-using-python-ce21aa90ade6
