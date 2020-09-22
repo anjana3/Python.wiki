@@ -1,6 +1,5 @@
 **(Best video classes for Python)**
 
-> https://www.youtube.com/watch?v=gm_TJxtbIvQ
 
 **(it has tutorial of python)**
 
